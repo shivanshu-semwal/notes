@@ -9,18 +9,21 @@ theme:
   palette:
     - media: "(prefers-color-scheme)"
       scheme: default
+      primary: black
       accent: deep purple
       toggle:
         icon: material/brightness-auto
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
+      primary: black
       accent: deep purple
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
+      primary: black
       accent: amber
       toggle:
         icon: material/brightness-4
