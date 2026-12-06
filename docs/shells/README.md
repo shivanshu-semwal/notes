@@ -91,3 +91,11 @@ isig icanon iexten echo echoe echok -echonl -noflsh -xcase -tostop -echoprt echo
 - `^j` - alternative to the enter (carriage return)
 - `^m` - alternative to the enter
 - `sitty sane` - restores the terminal
+
+## Resources
+
+- [Bash Guide for Beginners](http://bash.cyberciti.biz/guide/Main_Page)
+- [cmdchallenge](https://cmdchallenge.com) - interactive shell exercises
+- [Explain Shell](https://www.explainshell.com) - explain shell commands
+- [awesome-shell](https://github.com/alebcay/awesome-shell)
+- [awesome-bash](https://github.com/awesome-lists/awesome-bash)
