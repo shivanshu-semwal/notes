@@ -4,5 +4,5 @@
 
 ## Running
 
-- `pip install mkdocs-material`
-- `mkdocs serve`
+- `uv sync`
+- `uv run zensical serve`
