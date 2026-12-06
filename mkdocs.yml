@@ -3,25 +3,28 @@ site_url: https://shivanshu-semwal.github.io/notes/
 theme:
   name: material
   custom_dir: theme
+  font:
+    text: Ubuntu
+    code: Ubuntu Mono
   palette:
-  - media: "(prefers-color-scheme)"
-    scheme: default
-    accent: deep purple
-    toggle:
-      icon: material/brightness-auto
-      name: "Switch to light mode"
-  - media: "(prefers-color-scheme: dark)"
-    scheme: slate
-    accent: amber
-    toggle:
-      icon: material/brightness-2
-      name: "Switch to system theme"
-  - media: "(prefers-color-scheme: light)"
-    scheme: default
-    accent: deep purple
-    toggle:
-      icon: material/brightness-5
-      name: "Switch to dark mode"
+    - media: "(prefers-color-scheme)"
+      scheme: default
+      accent: deep purple
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
   logo: assets/favicon.ico
   favicon: assets/favicon.ico
   icon:
@@ -34,8 +37,6 @@ theme:
 # repo_url: https://github.com/shivanshu-semwal/notes
 # edit_uri:
 copyright: Copyright Shivanshu Semwal
-extra_css:
-  - assets/stylesheets/extra.css
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
   - assets/javascript/mathjax.js
@@ -54,8 +55,5 @@ markdown_extensions:
       alternate_style: true
   - attr_list
   - pymdownx.emoji:
-      emoji_index: !!python/name:materialx.emoji.twemoji 
-      emoji_generator: !!python/name:materialx.emoji.to_svg
-  - meta
-plugins:
-  - search
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
