@@ -1,0 +1,12 @@
+[project]
+name = "notes-site"
+version = "0.1.0"
+description = "Personal notes site"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["zensical"]
+
+[tool.uv]
+package = false
